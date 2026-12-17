@@ -1,0 +1,7 @@
+#pragma once
+
+#define WIFI_SSID "Wokwi-GUEST"
+#define WIFI_PASSWORD ""
+
+#define AIO_USERNAME "YOUR_ADAFRUIT_USERNAME"
+#define AIO_KEY "YOUR_ADAFRUIT_IO_KEY"
