@@ -1,0 +1,10 @@
+# Protect private credentials
+secrets.h
+
+# Ignore temporary files
+*.tmp
+*.log
+
+# Ignore system files
+.DS_Store
+Thumbs.db
